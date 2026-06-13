@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output (Vercel rebuilds this; never commit it)
+dist/
+
+# Stray local virtualenv (does not belong in the frontend)
+venv/
+
+# Local env files (real values live in Vercel's dashboard)
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+*.log
+.vscode/
+.idea/
